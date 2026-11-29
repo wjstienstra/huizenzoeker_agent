@@ -3623,6 +3623,30 @@
             "buurt": "Woudhuis",
             "prijs": 400000,
             "datum": "2026-11-27 23:26"
+        },
+        "https://www.reindersmakelaars.nl/woningen/billitonlaan-23-apeldoorn-906419a4fd9cf150ed44e4b419ad53ce5c4cab": {
+            "adres": "Billitonlaan 23, Apeldoorn",
+            "score": 8,
+            "motivatie": "De Billitonlaan 23 is een zeer charmante helft van een dubbel beeldbepalend pand uit 1923 met prachtige authentieke elementen (glas-in-lood, paneeldeuren, terrazzovloer en open haard). Met een woonoppervlakte van 123 m\u00b2 zit het net onder de richtlijn van 125m2, maar de praktische indeling met vaste trap naar de zolder en de uitgebouwde serre compenseren dit ruimschoots. De vierkante meterprijs bedraagt circa \u20ac 5.200 (\u20ac 639.500 / 123 m\u00b2), wat iets boven de marktgegroeide norm ligt, maar gezien de uitstekende staat, isolatie (energielabel C) en het unieke karakter volledig te rechtvaardigen is. De zonnige zuidwesttuin biedt bovendien voldoende ruimte voor een kleine sauna. Een uitstekende match voor Willem-Jan.",
+            "buurt": "Apeldoorn (rustige weg / bosrijke omgeving)",
+            "prijs": 639500,
+            "datum": "2026-11-29 22:47"
+        },
+        "https://www.reindersmakelaars.nl/woningen/eendrachtstraat-74-apeldoorn-9064198950c44ce6d7445995f0c93591f72c56": {
+            "adres": "Eendrachtstraat 74",
+            "score": 5,
+            "motivatie": "De Eendrachtstraat 74 betreft een moderne, vrijstaande woning uit 1987 met een goede prijs-kwaliteitverhouding (ca. \u20ac 5.609 per m\u00b2 inclusief overige inpandige ruimte / ca. \u20ac 5.600+ op basis van de 115m\u00b2 woonoppervlakte, wat aan de prijzige kant is voor de m\u00b2). Qua bouwstijl en authentieke elementen scoort de woning laag omdat het een jarend-tachtig bouw betreft in plaats van de gewenste jaren '30 stijl, glas-in-lood of paneeldeuren. Wel biedt de woning uitstekende pluspunten op het gebied van verduurzaming (energielabel A, zonnepanelen), een royale tuin met sauna-potentie en een losse werkruimte/gastenverblijf. Vanwege het ontbreken van het specifieke historische karakter past dit object minder goed bij het Woon-DNA van Willem-Jan.",
+            "buurt": "Westenenk/De Heeze",
+            "prijs": 645000,
+            "datum": "2026-11-29 22:48"
+        },
+        "https://www.koningsstede.nl/woningen/schuttersweg-37-apeldoorn-93664994365d643b97436fa6ac5907c8f33faa": {
+            "adres": "Schuttersweg 37",
+            "score": 5,
+            "motivatie": "De woning aan de Schuttersweg 37 bevindt zich in de geliefde wijk Sprengenbos en is recent (2024-2026) ingrijpend vernieuwd en verduurzaamd naar energielabel A. Met een woonoppervlakte van 98 m\u00b2 zit deze woning echter ruim onder de richtlijn van 125-175 m\u00b2. Het betreft een tussenwoning uit 1956 (0 pnt bouwstijl), er zijn geen harde bewijzen van specifieke historische stijlelementen zoals glas-in-lood of en-suite deuren (0 pnt authentieke elementen). De vierkante meterprijs ligt op ca. \u20ac 4.990,- op basis van de woonoppervlakte, wat aan de stevige kant is voor een tussenwoning, hoewel de staat van onderhoud uitstekend is (1 pnt prijs-kwaliteit). De achtertuin op het zuiden is fraai aangelegd en biedt privacy, al is de ruimte voor een sauna beperkt (1 pnt buitenruimte). De ligging in de woonwijk is rustig en goed (2 pnt ligging). Totaalscore komt hiermee op 5 punten. Hoewel het een instapklare en comfortabele woning betreft, sluit het qua type, afmeting en historische karakter onvoldoende aan bij het gewenste woon-DNA.",
+            "buurt": "Sprengenbos",
+            "prijs": 489000,
+            "datum": "2026-11-29 22:51"
         }
     },
     "harderwijk_ermelo": {
@@ -5449,6 +5473,22 @@
             "buurt": "Ermelo",
             "prijs": 525000,
             "datum": "2026-11-27 23:28"
+        },
+        "https://www.janvandenberg-makelaar.nl/woningen/tuinfluiterstraat-71-ermelo-9394922d09f184418249c384da45d2a44f90d6": {
+            "adres": "Tuinfluiterstraat 71, Ermelo",
+            "score": 4,
+            "motivatie": "De Tuinfluiterstraat 71 is een eengezinswoning (tussenwoning) en daarmee niet levensloopbestendig of voorzien van een lift (0 punten). De staat van afwerking is degelijk en netjes, maar niet uitgesproken luxueus of modern ingericht (1 punt). Qua maatvoering valt de woning met 119 m\u00b2 netjes binnen de richtlijn en biedt het voldoende ruimte (2 punten). De achtertuin op het westen is compact en onderhoudsvriendelijk (1 punt). De woning is per direct beschikbaar en valt binnen het budget van Ida (1 punt). De totale match score komt hiermee uit op 4 punten. Hoewel de woning goed is onderhouden en qua grootte past, sluit het type (gezinswoning met alle slaapkamers op de verdieping) niet aan bij de wens voor een levensloopbestendige woning of luxe appartement.",
+            "buurt": "Ermelo",
+            "prijs": 446000,
+            "datum": "2026-11-29 22:52"
+        },
+        "https://www.bartjansenmakelaars.nl/woningen/kuyperlaan-4-harderwijk-44104647bba4ccaad443d822de84aab9db748": {
+            "adres": "Kuyperlaan 4, Harderwijk",
+            "score": 4,
+            "motivatie": "De woning aan de Kuyperlaan is een standaard gezinswoning met alle slaapkamers op de verdiepingen en mist een lift of gelijkvloers programma (0 punten). De staat van afwerking is redelijk, maar met een woonoppervlakte van 92 m\u00b2 valt het huis onder de gewenste 100-150 m\u00b2 (1 punt). De buitenruimte met een kleine voor- en achtertuin past wel bij de wensen (1 punt), en de woning is direct beschikbaar (1 punt). Totaal komt dit op 4 punten; het is geen levensloopbestendige woning en te klein qua woonoppervlakte.",
+            "buurt": "De Wittenhagen",
+            "prijs": 379500,
+            "datum": "2026-11-29 22:53"
         }
     },
     "moeder_harderwijk_ermelo": {
