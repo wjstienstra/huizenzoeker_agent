@@ -3655,6 +3655,14 @@
             "buurt": "Componistenkwartier",
             "prijs": 450000,
             "datum": "2026-12-01 05:48"
+        },
+        "https://www.goos.nl/woning/anijsstraat-72": {
+            "adres": "Anijsstraat 72, 7322 PS Apeldoorn",
+            "score": 3,
+            "motivatie": "Dit is een drive-in tussenwoning in de wijk Zevenhuizen en sluit daarmee qua bouwstijl (jaren '70 massa-bouw) totaal niet aan bij Willem-Jans wensen voor een jaren '30 herenhuis of karakteristieke woning met glas-in-lood en paneeldeuren. Hoewel de prijs per vierkante meter en de tuin met veranda goed in orde zijn en er elementen zoals een houtkachel aanwezig zijn, ontbreken de historische stijlkenmerken volledig en scoort het type woning onvoldoende op het Woon-DNA van Willem-Jan.",
+            "buurt": "Zevenhuizen",
+            "prijs": 350000,
+            "datum": "2026-12-02 13:04"
         }
     },
     "harderwijk_ermelo": {
@@ -5497,6 +5505,14 @@
             "buurt": "De Wittenhagen",
             "prijs": 379500,
             "datum": "2026-11-29 22:53"
+        },
+        "https://www.bijwillem.nl": {
+            "adres": "Elzenlaan 12, Harderwijk",
+            "score": 1,
+            "motivatie": "Dit betreft een standaard tussenwoning waarbij alle slaapkamers zich op de verdieping bevinden en er geen lift aanwezig is (0 punten voor type). Daarnaast heeft de woning energielabel E en is er sprake van een reguliere gezinswoning, wat niet past bij de levensloopbestendige wensen van Ida. Het ontbreken van gelijkvloers wonen of een luxe appartement met lift maakt deze woning ongeschikt.",
+            "buurt": "Harderwijk",
+            "prijs": 395000,
+            "datum": "2026-12-02 13:06"
         }
     },
     "moeder_harderwijk_ermelo": {
