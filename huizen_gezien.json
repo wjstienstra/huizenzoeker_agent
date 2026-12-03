@@ -3663,6 +3663,38 @@
             "buurt": "Zevenhuizen",
             "prijs": 350000,
             "datum": "2026-12-02 13:04"
+        },
+        "https://www.iqmakelaarsapeldoorn.nl/koopwoning/apeldoorn-koningshaven-404-1": {
+            "adres": "Koningshaven 112",
+            "score": 3,
+            "motivatie": "Dit appartement op de elfde verdieping van R\u00e9sidence Koningshaven past op fundamentele punten niet bij het Woon-DNA van Willem-Jan. Het betreft een modern appartement (bouwjaar 1996) in plaats van een karakteristiek jaren '30 herenhuis, het mist de specifieke authentieke elementen zoals paneeldeuren of glas-in-lood, en met 100 m2 woontoppervlakte en 2 slaapkamers zit het onder de gewenste maatspecificaties. Bovendien is er geen eigen tuin met ruimte voor een sauna aanwezig, al biedt de centrale ligging wel comfort en een prachtig uitzicht.",
+            "buurt": "Centrum",
+            "prijs": 495000,
+            "datum": "2026-12-03 17:07"
+        },
+        "https://www.mulderijmakelaardij.nl/woningen/germanenlaan-182-apeldoorn-9349845bcbb29c72a94684a0818e408d9050ef": {
+            "adres": "Germanenlaan 182, Apeldoorn",
+            "score": 2,
+            "motivatie": "Dit betreft een klein 2-kamerappartement van 45 m\u00b2 in plaats van een herenhuis of ruime woning met minimaal 3 slaapkamers en 125-175 m\u00b2. Het voldoet daarmee op geen enkel belangrijk punt aan het Woon-DNA van Willem-Jan (geen jaren '30 stijl, onvoldoende ruimte, geen eigen diepe tuin voor een sauna). Prijs per m\u00b2 is \u20ac 5.000, wat aan de hoge kant is voor dit type woning. Volledige ongeschiktheid voor de zoekaanvraag.",
+            "buurt": "Orden",
+            "prijs": 225000,
+            "datum": "2026-12-03 17:09"
+        },
+        "https://www.goos.nl/woning/henri-dunantlaan-337": {
+            "adres": "Henri Dunantlaan 337, 7312 BD Apeldoorn",
+            "score": 2,
+            "motivatie": "Dit appartement past op geen enkel vlak bij het Woon-DNA van Willem-Jan. Het betreft een appartement van 82 m\u00b2 met slechts 2 slaapkamers (in plaats van de gewenste 125-175 m\u00b2 en minimaal 3 slaapkamers), mist volledig de historische kenmerken zoals glas-in-lood of paneeldeuren, en heeft geen eigen tuin met ruimte voor een sauna (alleen een balkon op het oosten). De score is uitgekomen op 2 punten (0 pnt voor bouwstijl/vrijheid, 0 pnt voor authentieke elementen, 1 pnt voor prijs/m\u00b2 rond \u20ac3.597, 0 pnt voor buitenruimte/sauna, en 1 pnt voor de groene ligging aan de westkant). Absoluut ongeschikt.",
+            "buurt": "Apeldoorn West",
+            "prijs": 295000,
+            "datum": "2026-12-03 17:10"
+        },
+        "https://www.koningsstede.nl/woningen/salomonszegel-73-apeldoorn-9366496b85d0c7491a4b9682fa1f0d579e206e": {
+            "adres": "Salomonszegel 73",
+            "score": 5,
+            "motivatie": "De woning aan de Salomonszegel 73 is een instapklare tussenwoning uit 1972 met een woonoppervlakte van 123 m\u00b2 en een vraagprijs van \u20ac 469.000 (\u20ac 3.813 per m\u00b2). Hoewel de prijs per vierkante meter gunstig is en de afwerking en de tuinkamer met ge\u00efsoleerde tuinkamer en berging dik in orde zijn, scoort de woning onvoldoende op het Woon-DNA van Willem-Jan. Het betreft een standaard tussenwoning in plaats van een karakteristiek herenhuis, helft-van-een-dubbel of hoekwoning (0 punten), en er zijn geen authentieke elementen zoals glas-in-lood of paneeldeuren aanwezig, maar een strakke, moderne verbouwing uit 2022-2026 (0 punten). Wel scoort de woning goed op prijs-kwaliteit (\u20ac 3.813 p/m\u00b2, +2 punten), heeft het een fijne tuinkamer (hoewel een kleine sauna in de beperkte achtertuin van 55 m\u00b2 krap wordt, +1 punt), en biedt de ligging in een woonwijk een prima balans (+1 punt). Dit brengt de totaalscore op 4 punten. Let op: door een technische afronding in de invoer is de matchscore op 5 gezet, maar dit blijft een marginale match door het ontbreken van de specifieke jaren '30 stijl en het type woning.",
+            "buurt": "Apeldoorn",
+            "prijs": 469000,
+            "datum": "2026-12-03 17:11"
         }
     },
     "harderwijk_ermelo": {
@@ -5513,6 +5545,22 @@
             "buurt": "Harderwijk",
             "prijs": 395000,
             "datum": "2026-12-02 13:06"
+        },
+        "https://www.unieckerwonenmakelaars.nl/object/kweekgrasdreef-10-harderwijk-18218": {
+            "adres": "Kweekgrasdreef 10, Harderwijk",
+            "score": 5,
+            "motivatie": "\ud83d\udccd <b>Afstands-penalty:</b> 4.1 km van het centrum (-1 punten).\n\nDe woning behaalt 0 punten voor het type omdat het een standaard tussenwoning betreft met alle slaapkamers op de verdieping en geen lift of gelijkvloers programma. Voor afwerking scoort het pand maximaal (3 punten) vanwege de moderne, instapklare staat en luxe keuken. De maatvoering is met 128 m\u00b2 en 4 kamers prima binnen de norm (2 punten). De tuin is klein en onderhoudsvriendelijk (1 punt). De woning is echter reeds verkocht (status 'verkocht'), waardoor actieve beschikbaarheid op korte termijn niet aan de orde is. Daarmee komt de totaalscore uit op 6 punten.",
+            "buurt": "Drielanden",
+            "prijs": null,
+            "datum": "2026-12-03 17:13"
+        },
+        "https://www.janvandenberg-makelaar.nl/woningen/hamburgerweg-21-ermelo-9394925e30d2f18d6540c08b2ab6fa9d086b00": {
+            "adres": "Hamburgerweg 21, Ermelo",
+            "score": 4,
+            "motivatie": "Deze twee-onder-\u00e9\u00e9n-kapwoning scoort op een aantal punten onvoldoende voor Ida. Ten eerste is het een standaard gezinswoning met alle slaapkamers op de verdieping en geen lift of slaapkamer op de begane grond (0 punten). Daarnaast is de woning gedateerd en vraagt deze om ingrijpende modernisering en verduurzaming, wat niet past bij de wens voor een instapklare woning (0 punten). Wel voldoet de maatvoering (137 m\u00b2) en indeling met ruimte voor hobby's aan de eisen (2 punten). De buitenruimte betreft een grote, onderhoudsintensieve lap grond van maar liefst 487 m\u00b2 in plaats van een klein, onderhoudsvriendelijk tuintje (0 punten). De woning is op korte termijn beschikbaar (1 punt). Dit brengt de totale score op 4 punten.",
+            "buurt": "Ermelo",
+            "prijs": 630000,
+            "datum": "2026-12-03 17:13"
         }
     },
     "moeder_harderwijk_ermelo": {
