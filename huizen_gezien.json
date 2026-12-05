@@ -3735,6 +3735,22 @@
             "buurt": "Apeldoorn",
             "prijs": 450000,
             "datum": "2026-12-04 22:54"
+        },
+        "https://www.reindersmakelaars.nl/woningen/arie-liemanlaan-44-apeldoorn-9064191f969ff8d929467a917cf4d60e9872e2": {
+            "adres": "Arie Liemanlaan 44",
+            "score": 5,
+            "motivatie": "Deze twee-onder-een-kapwoning uit 1991 sluit functioneel en qua verduurzaming uitstekend aan op praktische woonwensen, maar mist het gezochte Woon-DNA op het gebied van historisch karakter en authentieke details volledig. \n\nPuntenscore volgens het raster:\n- Bouwstijl & Vrijheid (0/2 pnt): Een degelijke helft-van-een-dubbel, maar het betreft doorsnee bouw uit 1991 zonder de gezochte vooroorlogse architectuur of herenhuizen-uitstraling.\n- Authentieke Elementen & Interieur (0/2 pnt): Volledig afwezig; voorzien van kunststof kozijnen en een modern interieur, zonder en-suite, paneeldeuren of glas-in-lood.\n- Prijs-Kwaliteit & Vierkante Meters (2/2 pnt): Zeer scherp geprijsd met een vraagprijs van ca. \u20ac 3.967 per m\u00b2 (151 m\u00b2 woonoppervlakte) en een uitmuntend energielabel A.\n- Buitenruimte & Sauna-potentie (2/2 pnt): Uitstekend; met een perceel van 506 m\u00b2 en een diepe, zonnige achtertuin van circa 254 m\u00b2 op het westen is er alle denkbare ruimte en privacy voor een sauna en buitenverblijf.\n- Ligging, Rust & Omgeving (1/2 pnt): Rustig gelegen aan een woonerf/laan in de wijk Winkewijert (Apeldoorn Zuidwest nabij Ugchelen). Prettig en groen, maar niet de historische bos- of villarijke ambiance van Apeldoorn Noord of West.\n\nEindconclusie: Een energetisch en ruimtelijk zeer aantrekkelijk huis met een prachtige tuin, maar vanwege het ontbreken van enig historisch karakter geen match met het Woon-DNA.",
+            "buurt": "Winkewijert",
+            "prijs": 599000,
+            "datum": "2026-12-05 22:25"
+        },
+        "https://www.reindersmakelaars.nl/woningen/anklaarseweg-408-apeldoorn-90641969fb974b333547db87b06b1be0d101b2": {
+            "adres": "Anklaarseweg 408",
+            "score": 5,
+            "motivatie": "Bouwstijl & Vrijheid (1/2): Vrijstaande woning op een perceel van 549 m\u00b2 met garage en oprit, maar gebouwd in 1968 waardoor het de gewenste vooroorlogse allure of villa-uitstraling mist.\nAuthentieke Elementen & Interieur (0/2): Sluit niet aan op het gezochte Woon-DNA; er is behoudens een traditionele open haard geen sprake van glas-in-lood, paneeldeuren of en-suite verdelingen.\nPrijs-Kwaliteit & Vierkante Meters (1/2): Met een vraagprijs van \u20ac 4.870 per m\u00b2 (123 m\u00b2 woonoppervlak) en energielabel D, gecombineerd met een oudere cv-ketel (2007) en noodzaak tot modernisering, is de woning fors geprijsd voor een jaren '60 object.\nBuitenruimte & Sauna-potentie (2/2): Zeer sterke categorie; de zonnige achtertuin (18 x 13 meter) op het zuidwesten biedt uitstekende privacy en meer dan voldoende fysieke ruimte voor het plaatsen van een sauna.\nLigging, Rust & Omgeving (1/2): De Anklaarseweg is een doorgaande wijkas richting o.a. winkelcentrum Anklaar, wat voor drukte aan de voorzijde zorgt. De royale en diepe achtertuin compenseert dit echter deels in leefgenot.\nConclusie: De riante tuin en het vrijstaande karakter zijn pluspunten, maar het complete ontbreken van jaren '30/historische elementen en het bouwjaar 1968 maken dit geen match met het Woon-DNA.",
+            "buurt": "Zevenhuizen",
+            "prijs": 599000,
+            "datum": "2026-12-05 22:26"
         }
     },
     "harderwijk_ermelo": {
@@ -5633,6 +5649,38 @@
             "buurt": "Het Verscholen Dorp",
             "prijs": 135000,
             "datum": "2026-12-04 22:58"
+        },
+        "https://www.bwmakelaardij.nl/woningaanbod/hortuspark-2": {
+            "adres": "Hortuspark 2, Harderwijk",
+            "score": 4,
+            "motivatie": "Deze woning scoort op afwerking (3 pnt) en beschikbaarheid/planning (1 pnt) punten, maar valt zwaar door de mand op maatvoering (met 75 m\u00b2 ver onder de gewenste 100-150 m\u00b2) en is bovendien een huurwoning in plaats van een koopwoning. Het type is een standaard stadswoning in plaats van levensloopbestendig of een luxe appartement met lift. Daarmee is deze woning niet geschikt voor Ida.",
+            "buurt": "Binnenstad Harderwijk",
+            "prijs": 2250,
+            "datum": "2026-12-05 22:32"
+        },
+        "https://www.bwmakelaardij.nl/woningaanbod/hortuspark-4": {
+            "adres": "Hortuspark 4, 3841 BZ Harderwijk",
+            "score": 1,
+            "motivatie": "De woning valt direct af vanwege twee harde uitsluiters: het betreft een huurwoning (Ida zoekt koop) met een woonoppervlakte van slechts 75 m\u00b2, wat ruim onder de ondergrens van 100 m\u00b2 valt. Daarnaast is de oplevering in 2026/nieuwbouw. De totale score komt hiermee op 1 punt.",
+            "buurt": "Historische Binnenstad / Hortuspark",
+            "prijs": 2150,
+            "datum": "2026-12-05 22:33"
+        },
+        "https://www.bwmakelaardij.nl/woningaanbod/hortuspark-1": {
+            "adres": "Hortuspark 1",
+            "score": 1,
+            "motivatie": "Deze woning scoort op bijna alle punten onvoldoende voor Ida's profiel. Ten eerste betreft het een huurwoning van \u20ac 2.650,- per maand (buiten het koopbudget van \u20ac 800.000, hoewel huur niet direct past in de aankoopopdracht). Belangrijker nog is de harde uitsluiter: het betreft nieuwbouw in een project dat pas in 2026 wordt opgeleverd, en daarnaast valt de woonoppervlakte met 88 m\u00b2 ruim onder de richtlijn van 100-150 m\u00b2. Daarmee krijgt de woning direct een gefixeerde eindscore van 1 punt.",
+            "buurt": "Historische binnenstad (Hortuspark)",
+            "prijs": null,
+            "datum": "2026-12-05 22:33"
+        },
+        "https://www.bwmakelaardij.nl/woningaanbod/hortuspark-3": {
+            "adres": "Hortuspark 3, 3841 BZ Harderwijk",
+            "score": 1,
+            "motivatie": "Deze woning is een huurwoning en valt daarmee buiten het aankoopprofiel van Ida. Bovendien is het woonoppervlakte van 75 m\u00b2 te klein (richtlijn is 100-150 m\u00b2) en betreft het een nieuwbouwproject met een oplevering in 2026/2027. Hierdoor krijgt de woning op basis van de harde uitsluiter een gefixeerde score van 1.",
+            "buurt": "Historische Binnenstad / Hortuspark",
+            "prijs": 2250,
+            "datum": "2026-12-05 22:33"
         }
     },
     "moeder_harderwijk_ermelo": {
