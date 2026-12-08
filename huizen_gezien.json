@@ -3759,6 +3759,14 @@
             "buurt": "Apeldoorn",
             "prijs": 275000,
             "datum": "2026-12-06 22:26"
+        },
+        "https://www.goos.nl/woning/zutphenseweg-44": {
+            "adres": "Zutphenseweg 44, 7382 AM Klarenbeek",
+            "score": 1,
+            "motivatie": "\ud83d\udccd <b>Afstands-penalty:</b> 9.2 km van het centrum (-9 punten).\n\nDeze prachtige, volledig gerenoveerde hallenhuisboerderij in Klarenbeek overtreft ruimschoots de ruimtelijke en historische wensen van Willem-Jan (257 m\u00b2 wonen, authentieke elementen zoals gebinten en granito vloer, en eindeloze buitenruimte met sauna-potentie). Het huis scoort uitstekend op karakter, indeling en verduurzaming (A++ met warmtepomp en zonnepanelen). Er zijn echter twee fundamentele kanttekeningen: de vraagprijs van \u20ac 1.350.000 overschrijdt het maximale budget van Willem-Jan (\u20ac 900.000) aanzienlijk, en de locatie bevindt zich in Klarenbeek (tussen Apeldoorn en Zutphen) in plaats van direct in Apeldoorn. Zelfs met de optie om het agrarische weiland te excluderen, zal de prijs vermoedelijk ruim boven het budget blijven. Hierdoor is de woning helaas niet haalbaar binnen de gestelde financi\u00eble kaders.",
+            "buurt": "Klarenbeek (buitengebied)",
+            "prijs": 1350000,
+            "datum": "2026-12-08 04:05"
         }
     },
     "harderwijk_ermelo": {
