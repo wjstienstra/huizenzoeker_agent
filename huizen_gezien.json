@@ -3767,6 +3767,14 @@
             "buurt": "Klarenbeek (buitengebied)",
             "prijs": 1350000,
             "datum": "2026-12-08 04:05"
+        },
+        "https://www.koningsstede.nl/woningen/beekpark-47-apeldoorn-93664948b5793feb544060bf8dac5fdc35ef02": {
+            "adres": "Beekpark 47",
+            "score": 1,
+            "motivatie": "Deze woning sluit op vrijwel geen enkel punt aan bij het gezochte Woon-DNA. \n\n1. Bouwstijl & Vrijheid (0/2 pnt): Het betreft een gelijkvloers appartement in een modern complex uit 2003, zonder de gewenste historische allure of vrijheid.\n2. Authentieke Elementen & Interieur (0/2 pnt): Er zijn geen historische details zoals glas-in-lood, paneeldeuren of en-suite aanwezig.\n3. Prijs-Kwaliteit & Woonoppervlakte (0/2 pnt): Met 104 m\u00b2 woonoppervlakte blijft het appartement ruim onder de richtlijn van 125\u2013175 m\u00b2 en beschikt het over slechts twee slaapkamers. De vierkante meterprijs ligt met ca. \u20ac 5.288 per m\u00b2 fors boven de norm.\n4. Buitenruimte & Sauna-potentie (0/2 pnt): Hoewel er riante terrassen en een loggia aanwezig zijn, ontbreekt een eigen tuin en is het plaatsen van een buitensauna niet mogelijk.\n5. Ligging, Rust & Omgeving (1/2 pnt): De ligging direct aan het groene Beekpark is fraai, maar het betreft wel een dynamische centrumlocatie. \n\nConclusie: Een modern en comfortabel appartement, maar volstrekt niet passend bij het profiel van een karakteristiek jaren '30/herenhuis met tuin.",
+            "buurt": "Centrum",
+            "prijs": 550000,
+            "datum": "2026-12-09 01:28"
         }
     },
     "harderwijk_ermelo": {
@@ -5697,6 +5705,14 @@
             "buurt": "Historische Binnenstad / Hortuspark",
             "prijs": 2250,
             "datum": "2026-12-05 22:33"
+        },
+        "https://www.bwmakelaardij.nl/woningaanbod/stakenbergerhout-7": {
+            "adres": "Stakenbergerhout 7, 3845 JE Harderwijk",
+            "score": 4,
+            "motivatie": "\ud83d\udccd <b>Afstands-penalty:</b> 3.7 km van het centrum (-1 punten).\n\nDeze woning scoort punten op het gebied van maatvoering (135 m\u00b2 en voldoende kamers voor logees/hobby's) en buitenruimte (kleine, onderhoudsvriendelijke tuin op het zuiden), en is direct beschikbaar. Echter betreft dit een standaard eengezinswoning met alle slaapkamers op de verdiepingen en geen lift of slaap-/badkamer op de begane grond (0 punten voor levensloopbestendigheid). Daarnaast is de afwerking degelijk maar niet uitgesproken luxueus of modern instapklaar te noemen (1 punt). Daardoor komt de totaalscore uit op 5 punten.",
+            "buurt": "Drielanden / Harderhout II",
+            "prijs": 475000,
+            "datum": "2026-12-09 01:31"
         }
     },
     "moeder_harderwijk_ermelo": {
