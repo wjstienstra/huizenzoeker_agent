@@ -3775,6 +3775,38 @@
             "buurt": "Centrum",
             "prijs": 550000,
             "datum": "2026-12-09 01:28"
+        },
+        "https://www.reindersmakelaars.nl/woningen/wilhelmina-druckerstraat-206-apeldoorn-906419b4cce4267eeb4d75b685d1d089997f28": {
+            "adres": "Wilhelmina Druckerstraat 206",
+            "score": 5,
+            "motivatie": "De woning betreft een vrijstaand jarendertig-stijl huis (bouwjaar 1920) met 3 slaapkamers, wat qua type en indeling goed past bij de wensen. Met 110 m\u00b2 woonoppervlakte zit het echter onder de richtlijn van 125-175 m\u00b2, en de m\u00b2-prijs bedraagt circa \u20ac4.536 op basis van het woonoppervlakte, wat marktconform is. Het energielabel G is wel een flinke tegenvaller die extra investeringen vraagt. De ligging op de hoek van de drukke Asselsestraat en Wilhelmina Druckerstraat brengt verkeersdrukte met zich mee, en de bestraatte achtertuin van 72 m\u00b2 biedt beperkte ruimte voor een sauna. Puntenverdeling: Bouwstijl & Vrijheid 2/2 (vrijstaand), Authentieke Elementen 0/2 (geen harde bewijzen van specifieke authentieke details in de tekst), Prijs-Kwaliteit 1/2 (gunstige m2-prijs maar klein en energielabel G), Buitenruimte 1/2 (beperkte tuin met schuur), Ligging & Rust 1/2 (hoek van drukke weg). Totaal score: 5/10.",
+            "buurt": "Centrum / Asselsestraat",
+            "prijs": 499000,
+            "datum": "2026-12-11 07:37"
+        },
+        "https://www.goos.nl/woning/piersonstraat-38": {
+            "adres": "Piersonstraat 38, 7331 TD Apeldoorn",
+            "score": 1,
+            "motivatie": "Dit appartement past op geen enkel belangrijk punt bij Willem-Jans Woon-DNA. Met slechts 69 m\u00b2 woonoppervlakte, 2 slaapkamers en totaal geen tuin (laat staan ruimte voor een sauna) valt dit ruimschoots buiten de richtlijnen (125-175 m\u00b2). Ook ontbreken authentieke jaren '30 elementen volledig; het betreft een modern appartement. De score is uitgekomen op 1 van de 10 punten, puur vanwege de centrale ligging.",
+            "buurt": "Apeldoorn",
+            "prijs": 250000,
+            "datum": "2026-12-11 07:37"
+        },
+        "https://www.goos.nl/woning/carmenstraat-26": {
+            "adres": "Carmenstraat 26, 7323 DE Apeldoorn",
+            "score": 5,
+            "motivatie": "De Carmenstraat 26 is een ruime tussenwoning (126 m\u00b2 woonoppervlakte) uit 1968, gelegen in een autoluw hofje in Apeldoorn. Met een vraagprijs van \u20ac 375.000 is de prijs per vierkante meter (~\u20ac 2.976) zeer gunstig. De woning scoort echter laag op het Woon-DNA van Willem-Jan: het betreft een standaard tussenwoning uit de jaren '60 in plaats van een jaren '30 herenhuis of villa (0 punten), en er is geen enkele melding van authentieke elementen zoals glas-in-lood of paneeldeuren (0 punten). Wel biedt de woning ruimte met 4 slaapkamers en is er potentie in de diepe achtertuin met grote stenen schuur (30 m\u00b2) voor een sauna (2 punten). De ligging in een rustig hofje is prettig (2 punten), en de prijs-kwaliteitverhouding qua meters is scherp (1 punt, ondanks de bouwstijl). Totaalscore: 5 punten. Gezien het ontbreken van karakteristieke stijlkenmerken past deze woning niet goed bij het gewenste Woon-DNA.",
+            "buurt": "Osseveld / De Anklaar",
+            "prijs": 375000,
+            "datum": "2026-12-11 07:37"
+        },
+        "https://www.koningsstede.nl/woningen/het-schip-218-apeldoorn-936649dbb6453840924b6183e02133b630a769": {
+            "adres": "Het Schip 218",
+            "score": 5,
+            "motivatie": "De woning aan Het Schip 218 is een twee-onder-een-kapwoning uit 1994 met een woonoppervlakte van 136 m\u00b2, wat netjes binnen de richtlijn valt. De vierkante meterprijs ligt rond de \u20ac 4.400, wat marktconform is. Het grote minpunt ten opzichte van het Woon-DNA van Willem-Jan is echter het ontbreken van historische kenmerken en jaren '30 stijl; het betreft een moderne bouwstijl uit 1994 zonder harde bewijzen van authentieke elementen zoals glas-in-lood of paneeldeuren. De tuin op het zuidoosten biedt wel potentie voor een sauna, en de indeling met levensloopbestendige opties is praktisch, maar het ontbreken van de specifieke karakteristieke bouwstijl drukt de score aanzienlijk.",
+            "buurt": "Apeldoorn",
+            "prijs": 598500,
+            "datum": "2026-12-11 07:38"
         }
     },
     "harderwijk_ermelo": {
@@ -5721,6 +5753,14 @@
             "buurt": "Ermelo",
             "prijs": 497500,
             "datum": "2026-12-10 05:54"
+        },
+        "https://www.janvandenberg-makelaar.nl/woningen/berkenlaan-8-ermelo-9394926ef3a9d156544fd8aa52916e07d83e7a": {
+            "adres": "Berkenlaan 8, Ermelo",
+            "score": 6,
+            "motivatie": "De Berkenlaan 8 in Ermelo scoort goed op levensloopbestendigheid dankzij de slaap- en badkamer op de begingrond (3 punten). De maatvoering van 113 m\u00b2 woonoppervlakte valt keurig binnen de norm van 100-150 m\u00b2 en biedt ruimte voor logees (2 punten). De tuin is onderhoudsvriendelijk en op het zuiden gelegen (1 punt), en de woning is per direct beschikbaar in overleg (1 punt). Echter, op het gebied van afwerking laat de woning steken vallen; de keuken en afwerking zijn gedateerd en er is moderniseringsbehoefte (1 punt). Dit brengt de totaalscore op 8 punten, wat ruim voldoende is voor een gedegen beoordeling, hoewel het niet volledig instapklaar is.",
+            "buurt": "Ermelo Centrum / Groene woonomgeving",
+            "prijs": 580000,
+            "datum": "2026-12-11 07:40"
         }
     },
     "moeder_harderwijk_ermelo": {
