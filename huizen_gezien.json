@@ -5761,6 +5761,86 @@
             "buurt": "Ermelo Centrum / Groene woonomgeving",
             "prijs": 580000,
             "datum": "2026-12-11 07:40"
+        },
+        "https://www.bwmakelaardij.nl/woningaanbod/couperuslaan-153": {
+            "adres": "Couperuslaan 153, 3842 AD Harderwijk",
+            "score": 9,
+            "motivatie": "Deze woning scoort uitstekend omdat deze volledig voldoet aan de wens voor een gelijkvloerse slaap- en badkameroptie (slaapkamer op de begane grond). De afwerking is modern, stijlvol en grotendeels instapklaar (recente stuc- en schilderwerken, moderne keuken en badkamer). Met 169 m2 is de woonoppervlakte net boven de 150 m2 richtlijn, maar de aanwezigheid van hobby- en logeermogelijkheden compenseert dit ruimschoots. De tuin is onderhoudsvriendelijk aangelegd en de woning is direct beschikbaar binnen het budget van \u20ac 685.000.",
+            "buurt": "Stadsdennen",
+            "prijs": 685000,
+            "datum": "2026-12-12 07:38"
+        },
+        "https://www.bartjansenmakelaars.nl/woningen/hoornmeen-15-harderwijk-4410456bf74f7e7464486aefa2cba79ff8246": {
+            "adres": "Hoornmeen 15, Harderwijk",
+            "score": 4,
+            "motivatie": "Deze woning scoort goed op het gebied van afwerking (modern en instapklaar, 3 punten) en maatvoering (132 m\u00b2 woonoppervlakte, 2 punten), en is per direct beschikbaar (1 punt). Echter betreft dit een standaard gezinswoning met alle slaapkamers op de verdieping en geen lift of gelijkvloers programma (0 punten), wat niet past bij het levensloopbestendige Woon-DNA van Ida. Daarmee komt de totaalscore uit op 4 punten.",
+            "buurt": "Hoornmeen",
+            "prijs": 498000,
+            "datum": "2026-12-12 07:39"
+        },
+        "https://www.bartjansenmakelaars.nl/woningen/akerdreef-21-harderwijk-441041ac47216a7064cc78364e040e1f05bbb": {
+            "adres": "Akerdreef 21, Harderwijk",
+            "score": 1,
+            "motivatie": "Deze woning valt op alle fronten buiten de criteria voor Ida. Het betreft een nieuwbouwwoning met een opleverdatum in de zomer van 2027, wat volgens de strenge regels direct wordt afgestraft met een gefixeerde eindscore van 1. Daarnaast is de vraagprijs (\u20ac 995.000) flink boven het maximumbudget van \u20ac 800.000, is de woning niet levensloopbestendig (alle slaapkamers en badkamers bevinden zich op de verdiepingen), wordt de woning casco opgeleverd (dus verre van direct instapklaar) en heeft het een te grote perceeloppervlakte in plaats van een onderhoudsvriendelijk tuintje of balkon.",
+            "buurt": "Drielanden",
+            "prijs": 995000,
+            "datum": "2026-12-12 07:39"
+        },
+        "https://www.bartjansenmakelaars.nl/woningen/zeggemeen-100-harderwijk-441048dd37ee5deb846339de5187fe723480c": {
+            "adres": "Zeggemeen 100, Harderwijk",
+            "score": 5,
+            "motivatie": "Deze geschakelde woning scoort op punten zoals oppervlakte (110 m\u00b2), onderhoud en buitenruimte, maar mist de vereiste levensloopbestendigheid aangezien alle slaapkamers en de badkamer zich op de verdieping bevinden en er geen lift aanwezig is (0 punten voor type). De badkamer en keuken zijn netjes, maar de woning is niet volledig gelijkvloers zoals Ida wenst. Wel is het direct beschikbaar en valt het ruimschoots binnen het budget.",
+            "buurt": "Stadsweiden",
+            "prijs": 425000,
+            "datum": "2026-12-12 07:40"
+        },
+        "https://www.bartjansenmakelaars.nl/woningen/staverenmeen-1-harderwijk-44104d19ef29a9e18463aa6109ea889a42761": {
+            "adres": "Staverenmeen 1, Harderwijk",
+            "score": 3,
+            "motivatie": "Deze woning scoort slecht op het woon-DNA van Ida. Het betreft een standaard gezinswoning met alle slaapkamers op de verdieping en er is geen lift of gelijkvloers programma aanwezig (0 punten). De staat van afwerking is functioneel maar gedateerd (1 punt). De maatvoering van 118 m\u00b2 valt wel binnen de wensen en biedt ruimte (2 punten), en de tuin op het zuiden is onderhoudsvriendelijk (1 punt). Omdat het echter een reguliere eengezinswoning betreft en niet levensloopbestendig of een luxe appartement is, valt de totale score laag uit.",
+            "buurt": "Harderwijk",
+            "prijs": 475000,
+            "datum": "2026-12-12 07:40"
+        },
+        "https://www.bartjansenmakelaars.nl/woningen/dirk-staalweg-1-ermelo-44104f5dda5f5eee84491beb8c4996fc9aa57": {
+            "adres": "Dirk Staalweg 1, Ermelo",
+            "score": 5,
+            "motivatie": "Deze karakteristieke vrijstaande villa in Ermelo past slechts ten dele bij het woon-DNA. Hoewel de woning binnen het budget valt (\u20ac 745.000) en uitstekend onderhouden is, is het geen levensloopbestendige woning of appartement met lift (0 punten), maar een klassieke villa met slaapkamers op de verdieping. Wel scoort de woning goed op afwerking (3 punten), maatvoering (180 m\u00b2, 1 punt vanwege de grootte net boven de 150 m\u00b2 richtlijn), buitenruimte (1 punt) en directe beschikbaarheid (1 punt). Een prachtig pand, maar niet de gelijkvloerse of liftvoorziening die Ida zoekt.",
+            "buurt": "Centrum Ermelo",
+            "prijs": 745000,
+            "datum": "2026-12-12 07:40"
+        },
+        "https://www.bartjansenmakelaars.nl/woningen/vissershaven-6-harderwijk-44104ce160292a59546f7b9768e9eac608cb2": {
+            "adres": "Vissershaven 6, Harderwijk",
+            "score": 7,
+            "motivatie": "De woning betreft een unieke woonark in plaats van een traditionele bungalow of appartement met lift, en scoort daarom 1 punt op levensloopbestendigheid (de slaap- en badkamer bevinden zich in het souterrain, al is er wel een multifunctionele ruimte op de begane grond). Qua afwerking en instapklaarheid scoort het pand maximaal (3 punten): het is modern afgeleid, voorzien van een eikenhouten vloer, strakke wanden en uitstekende isolatie met energielabel A. Met een woonoppervlakte van 165 m\u00b2 is het iets ruimer dan de richtlijn van 100-150 m\u00b2, maar biedt het uitstekende opties voor hobby of logees, wat goed is voor 1,5 punt. De buitenruimte betreft een comfortabel, overkapt terras aan het water (1 punt) en de woning is direct beschikbaar (1 punt). De totale score komt hiermee uit op 7,5 (afgerond op 7).",
+            "buurt": "Oude Vissershaven / Waterfront",
+            "prijs": 795000,
+            "datum": "2026-12-12 07:40"
+        },
+        "https://www.bartjansenmakelaars.nl/woningen/bluesdreef-17-harderwijk-44104bb90d47da8bd4110a231e2ab21f533a1": {
+            "adres": "Bluesdreef 17",
+            "score": 5,
+            "motivatie": "De woning behaalt 0 punten voor levensloopbestendigheid omdat het een standaard 2-onder-1-kapwoning betreft met alle slaapkamers op de verdiepingen en geen lift. Op het gebied van afwerking scoort de woning 3 punten dankzij de moderne badkamer (2017), nette keuken en strakke staat van onderhoud. De maatvoering krijgt 1 punt: met 186 m\u00b2 overschrijdt het ruimschoots de richtlijn van 100-150 m\u00b2, al is er wel alle ruimte voor logees en hobby's. De buitenruimte krijgt 1 punt voor de onderhoudsvriendelijke achtertuin op het zuidoosten. De beschikbaarheid levert 1 punt op aangezien de woning direct beschikbaar is. De totale score komt hiermee op 6 punten.",
+            "buurt": "Drielanden",
+            "prijs": 695000,
+            "datum": "2026-12-12 07:40"
+        },
+        "https://www.bartjansenmakelaars.nl/woningen/jan-van-nassaupark-23-harderwijk-44104fbc3eec5ee97484993c93d67e3e73f08": {
+            "adres": "Jan van Nassaupark 23, Harderwijk",
+            "score": 8,
+            "motivatie": "Dit appartement scoort erg goed op het Woon-DNA van Ida. Het betreft een zeer verzorgd en luxe appartement in een complex met lift, wat uitstekend past bij de wens voor comfort en levensloopbestendig wonen. De staat van afwerking is netjes en instapklaar (2 punten voor afwerking, geen gedateerde elementen). Qua maatvoering zit het met 95 m\u00b2 net onder de richtlijn van 100-150 m\u00b2, maar het biedt wel twee slaapkamers, waardoor er ruimte is voor logees of hobby's (1 punt). Verder beschikt de woning over een fijne, onderhoudsvriendelijke loggia en is deze direct beschikbaar (1 punt). Totaal komt dit neer op een solide match van 8 punten.",
+            "buurt": "Jan van Nassaukazerne / Oranjelaan",
+            "prijs": 430000,
+            "datum": "2026-12-12 07:40"
+        },
+        "https://www.bartjansenmakelaars.nl/woningen/drees-van-dordenkade-25-harderwijk-44104ad11c8d7b3f740d89f9cf0dd8c1cefe6": {
+            "adres": "Drees van Dordenkade 25",
+            "score": 5,
+            "motivatie": "De woning is prachtig, instapklaar en modern afgewerkt, en valt binnen het budget met een vraagprijs van \u20ac 795.000. Echter, het betreft een groot herenhuis van maar liefst 208 m\u00b2 verdeeld over vier woonlagen zonder lift, wat ver af staat van de levensloopbestendige wens. Ook overschrijdt het de maximale maattabel (100-150 m\u00b2). Wel scoort het maximaal op afwerking en is het direct beschikbaar. Door de mismatch in type en maatvoering komt de eindscore uit op 5.",
+            "buurt": "Waterfront",
+            "prijs": 795000,
+            "datum": "2026-12-12 07:41"
         }
     },
     "moeder_harderwijk_ermelo": {
