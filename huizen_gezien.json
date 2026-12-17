@@ -5849,6 +5849,22 @@
             "buurt": "Waterfront",
             "prijs": 795000,
             "datum": "2026-12-12 07:41"
+        },
+        "https://www.brandtmakelaars.nl/woning/harderwijk-vijhestraat-29": {
+            "adres": "Vijhestraat 29, 3841 CW Harderwijk",
+            "score": 5,
+            "motivatie": "De woning behaalt punten op de staat van afwerking (2 punten omdat het recent is vernieuwd en netjes is, hoewel geen luxe complex met lift) en directe beschikbaarheid (1 punt). Echter scoort het zwaar onvoldoende op maatvoering: met een woonoppervlakte van slechts 60 m\u00b2 valt het ruim onder de ondergrens van het Woon-DNA (100 - 150 m\u00b2). Ook ontbreken een lift en een volledig gelijkvloerse indeling (het bevindt zich op de 2e verdieping met een trap). Daardoor is de match beperkt.",
+            "buurt": "Binnenstad Harderwijk",
+            "prijs": 385000,
+            "datum": "2026-12-17 20:43"
+        },
+        "https://www.brandtmakelaars.nl/woning/harderwijk-wethouder-jansenlaan-142": {
+            "adres": "Wethouder Jansenlaan 142, 3844 DG Harderwijk",
+            "score": 6,
+            "motivatie": "Dit appartement in complex 'De Zandschelp' scoort goed op het gebied van type (complex met lift: 2 pnt) en staat van afwerking (volledig modern en instapklare staat met nieuwe keuken uit 2025: 3 pnt). De beschikbaarheid op korte termijn levert 1 punt op. Echter schiet de maatvoering flink te kort: met slechts 59 m\u00b2 woonoppervlakte valt het ruim onder de gewenste richtlijn van 100-150 m\u00b2 (0 pnt). Daardoor is er onvoldoende ruimte voor de gewenste hobby- of logeermogelijkheden. Buitenruimte bestaat uit een frans balkon en gezamenlijk dakterras (0,5 pnt). Totale score komt hiermee uit op 6 punten.",
+            "buurt": "Harderwijk",
+            "prijs": 319500,
+            "datum": "2026-12-17 20:43"
         }
     },
     "moeder_harderwijk_ermelo": {
