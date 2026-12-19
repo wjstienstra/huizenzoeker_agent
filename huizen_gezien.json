@@ -3815,6 +3815,22 @@
             "buurt": "De Parken",
             "prijs": 595000,
             "datum": "2026-12-16 07:23"
+        },
+        "https://www.reindersmakelaars.nl/woningen/1e-wormenseweg-222-a-apeldoorn-9064197c19ccbfa9f04475a11a89cde098e71c": {
+            "adres": "1e Wormenseweg 222 A",
+            "score": 6,
+            "motivatie": "Deze twee-onder-een-kapwoning scoort een 6 uit 10 op basis van het puntenraster:\n\n1. Bouwstijl & Vrijheid (1/2 pnt): Een ruime helft-van-een-dubbel met eigen oprit en garage, maar gebouwd in 1978 en zonder de gezochte vooroorlogse architectuur of herenhuizen-uitstraling.\n2. Authentieke Elementen & Interieur (0/2 pnt): Geen harde bewijzen van historische stijlkenmerken zoals glas-in-lood, paneeldeuren of en-suite separaties; het interieur is modern afgewerkt.\n3. Prijs-Kwaliteit & Vierkante Meters (2/2 pnt): Met een vraagprijs van \u20ac 695.000 voor maar liefst 196 m\u00b2 woonoppervlakte bedraagt de vierkante meterprijs ca. \u20ac 3.546 per m\u00b2. Dit ligt ruim onder het marktconforme niveau (< \u20ac 4.700/m\u00b2), zeker gezien het energielabel A en de uitstekende staat van onderhoud.\n4. Buitenruimte & Sauna-potentie (2/2 pnt): Een riant perceel (470 m\u00b2) met een zonnige achtertuin van 272 m\u00b2 op het westen, complete veranda \u00e9n een reeds ingebouwde sauna/spa in de woning.\n5. Ligging, Rust & Omgeving (1/2 pnt): Gelegen aan de levendigere 1e Wormenseweg in Apeldoorn Zuid; de diepe en vrije achtertuin vangt de reuring aan de voorzijde goed op, maar de wijk en straat bieden niet de lommerrijke Noord/West-sfeer.\n\nConclusie: Technisch, qua volume en comfort (energielabel A, 196 m\u00b2, souterrain, spa) een bijzonder aantrekkelijk aanbod met veel waar voor je geld, maar het mist het specifieke vooroorlogse Woon-DNA qua bouwjaar en authentiek karakter.",
+            "buurt": "Wormen (Apeldoorn Zuid)",
+            "prijs": 695000,
+            "datum": "2026-12-19 19:14"
+        },
+        "https://www.goos.nl/woning/klokkengietershoeve-101": {
+            "adres": "Klokkengietershoeve 101",
+            "score": 5,
+            "motivatie": "\ud83d\udccd <b>Afstands-penalty:</b> 4.1 km van het centrum (-1 punten).\n\nFeitelijke beoordeling op basis van het puntenraster:\n\n1. Bouwstijl & Vrijheid (1/2 pnt): Een ruime hoekwoning met aangebouwde garage en carport, maar het betreft moderne/jaren '70-'80 bouw en geen karakteristiek herenhuis of jaren '30 woning.\n2. Authentieke Elementen & Interieur (0/2 pnt): Geen harde historische stijlelementen aanwezig (geen glas-in-lood, en-suite of paneeldeuren). Het interieur is strak en modern ingericht met onder andere een kookeiland en natuurstenen vloer.\n3. Prijs-Kwaliteit & Vierkante Meters (2/2 pnt): Vraagprijs van \u20ac 595.000 voor 128 m\u00b2 woonoppervlakte komt neer op circa \u20ac 4.648 per m\u00b2. Dit is marktconform (< \u20ac 4.700 p/m\u00b2), zeker gezien het energielabel A en de extra vierkante meters van de garage (26 m\u00b2).\n4. Buitenruimte & Sauna-potentie (2/2 pnt): Met een perceel van 352 m\u00b2 en een vrij gelegen, verzorgde achtertuin is er volop privacy en fysieke ruimte voor het plaatsen van een kleine sauna.\n5. Ligging, Rust & Omgeving (1/2 pnt): De ligging in de woonwijk De Maten is rustig en praktisch nabij winkelcentrum De Eglantier, maar mist de lommerrijke, vooroorlogse sfeer van Apeldoorn Noord of West.\n\nConclusie: Functioneel een uitstekende, energiezuinige en ruime gezinswoning met een heerlijke tuin, maar stilistisch ontbreekt het gezochte Woon-DNA (jaren '30 karakter en authentieke details) volledig.",
+            "buurt": "De Maten",
+            "prijs": 595000,
+            "datum": "2026-12-19 19:17"
         }
     },
     "harderwijk_ermelo": {
@@ -5865,6 +5881,22 @@
             "buurt": "Harderwijk",
             "prijs": 319500,
             "datum": "2026-12-17 20:43"
+        },
+        "https://www.janvandenberg-makelaar.nl/woningen/cronjestraat-17-ermelo-93949209ea90e48fe94b598098b1d345f948db": {
+            "adres": "Cronj\u00e9straat 17, Ermelo",
+            "score": 6,
+            "motivatie": "De woning scoort maximaal op afwerking door de modernisering in 2020 (vloerverwarming, HR++ glas en moderne badkamer) en heeft een mooie maatvoering van 100 m\u00b2 met extra hobbyruimte op zolder en een fijne, onderhoudsvriendelijke tuin. Echter, het is een standaardtussenwoning met slaapkamers op de verdieping en geen lift of slaapkamer op de begane grond (0 punten voor levensloopbestendigheid), waardoor de totaalscore uitkomt op een 6. Daarmee past het qua comfort en instapklare staat wel binnen de wensen, maar mist het de specifieke gelijkvloerse wens.",
+            "buurt": "Ermelo",
+            "prijs": 437500,
+            "datum": "2026-12-19 19:23"
+        },
+        "https://www.bartjansenmakelaars.nl/woningen/europalaan-3-harderwijk-44104bb723ae086914e6e81627e93fc51f74e": {
+            "adres": "Europalaan 3, Harderwijk",
+            "score": 5,
+            "motivatie": "Deze 2-onder-1-kapwoning scoort maximaal op afwerking dankzij de recente, zeer luxe modernisering uit 2025 (keuken, badkamer, sanitair) en biedt met 137 m\u00b2 voldoende ruimte. Ook de buitenruimte (fijne tuin op het zuiden) en de beschikbaarheid zijn dik in orde. Echter, het betreft een standaard gezinswoning met alle slaapkamers en badkamer op de verdieping en geen lift of slaapkamer op de begane grond. Hierdoor scoort het type woning helaas 0 punten op het levensloopbestendige criterium, wat resulteert in een matige eindscore van 5.",
+            "buurt": "Slingerbos Zuid",
+            "prijs": 625000,
+            "datum": "2026-12-19 19:24"
         }
     },
     "moeder_harderwijk_ermelo": {
