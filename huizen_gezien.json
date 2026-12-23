@@ -3839,6 +3839,22 @@
             "buurt": "Centrum",
             "prijs": 469000,
             "datum": "2026-12-21 22:55"
+        },
+        "https://opendeur.nl/woningaanbod/vosselmanstraat-282-d-apeldoorn": {
+            "adres": "Vosselmanstraat 282-D",
+            "score": 2,
+            "motivatie": "Deze woning scoort 2 van de 10 punten op basis van het puntenraster en sluit niet aan bij het gewenste Woon-DNA:\n\n1. Bouwstijl & Vrijheid (0/2 pnt): Het betreft een portiekflat/appartement uit 1989 in een grootschalig complex; geen historisch herenhuis of karakteristieke woning.\n2. Authentieke Elementen & Interieur (0/2 pnt): Er zijn geen historische stijlelementen aanwezig zoals glas-in-lood, kamer-en-suite of paneeldeuren.\n3. Prijs-Kwaliteit & Vierkante Meters (1/2 pnt): Met een vraagprijs van \u20ac 325.000 voor 86 m\u00b2 bedraagt de m\u00b2-prijs circa \u20ac 3.779 (marktconform voor dit segment), maar de woonoppervlakte (86 m\u00b2) en het aantal slaapkamers (slechts 2) blijven ver achter bij de zoekcriteria van 125\u2013175 m\u00b2 en minimaal 3 slaapkamers.\n4. Buitenruimte & Sauna-potentie (0/2 pnt): Er is uitsluitend een balkon op het zuiden (17 m\u00b2), zonder tuin of mogelijkheid voor een buitensauna.\n5. Ligging, Rust & Omgeving (1/2 pnt): Zeer centrale ligging direct bij de voorzieningen van het centrum, maar met de bijbehorende stedelijke reuring en zonder priv\u00e9tuin.",
+            "buurt": "Centrum",
+            "prijs": 325000,
+            "datum": "2026-12-23 20:39"
+        },
+        "https://www.mulderijmakelaardij.nl/woningen/cereslaan-26-apeldoorn-9349842bc76d83f6524dfea0b30dedd30f774b": {
+            "adres": "Cereslaan 26, Apeldoorn",
+            "score": 9,
+            "motivatie": "Dit is een uitstekende match voor de wensen van Willem-Jan. Het betreft een karakteristieke, vrijstaande jaren '30 woning (2 punten) met authentieke elementen zoals een erker en een massief eikenhouten vloer (2 punten). Met een vraagprijs van \u20ac 650.000 voor 134 m\u00b2 woonoppervlak komt dit neer op ca. \u20ac 4.850 p/m\u00b2, wat keurig binnen de marktverhoudingen valt en zorgt voor een sterke prijs-kwaliteitverhouding (2 punten). De tuin heeft een fijne zonligging, veel privacy, een heerlijke overkapping en biedt voldoende ruimte voor het plaatsen van een kleine sauna (2 punten). De ligging wordt goed opgevangen door de beschutte achtertuin en de vele praktische extra's zoals de praktijkruimte maken dit een topobject (1 punt voor ligging). Totaalscore: 9 punten.",
+            "buurt": "Apeldoorn",
+            "prijs": 650000,
+            "datum": "2026-12-23 20:42"
         }
     },
     "harderwijk_ermelo": {
@@ -5905,6 +5921,14 @@
             "buurt": "Slingerbos Zuid",
             "prijs": 625000,
             "datum": "2026-12-19 19:24"
+        },
+        "https://www.brandtmakelaars.nl/woning/harderwijk-hierdenseweg-25": {
+            "adres": "Hierdenseweg 25, 3841 GV Harderwijk",
+            "score": 5,
+            "motivatie": "De vraagprijs van \u20ac 825.000 overschrijdt het maximale budget van \u20ac 800.000. Wat betreft de woning zelf scoort deze sterk op levensloopbestendigheid (slaap/werkkamer op de beg. grond, weliswaar badkamer op de 1e verdieping), uitstekende moderne staat van afwerking, een woonoppervlakte van 142 m\u00b2 en een fijne, onderhoudsarme buitenruimte. Helaas valt de woning direct af vanwege overschrijding van het budget.",
+            "buurt": "Centrum / Rand stadscentrum",
+            "prijs": 825000,
+            "datum": "2026-12-23 20:49"
         }
     },
     "moeder_harderwijk_ermelo": {
